@@ -1,6 +1,7 @@
 # Bug-Code
 Games to familiarise with G-Code
 
+[Live Demo](https://janalumi.github.io/Bug-Code/)
 
 Normalising CNC and breaking it out of specialised, gatekept engineering software. Turning mathematical curves into live toolpaths to give people immediate, visual feedback on how equations manifest in the physical world.
 
